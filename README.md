@@ -11,3 +11,4 @@ Devices can be controlled without the central hub or app needing to understand t
 Your challenge is to apply a design pattern that provides a flexible and scalable way to control a variety of smart home devices, ensuring that new devices can be added without disrupting the existing system's functionality.
 
 # UML
+<img width="2114" height="1479" alt="Blank diagram (3)" src="https://github.com/user-attachments/assets/b2978b03-8214-4695-9be8-d5f60c07dfb7" />
